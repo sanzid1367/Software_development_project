@@ -1,4 +1,4 @@
-1,Bus,Dhaka,Chittagong,08:00,50,50,300
+1,Bus,Dhaka,Chittagong,08:00,50,49,300
 2,Bus,Dhaka,Cox's Bazar,08:00,50,50,300
 3,Bus,Dhaka,Sylhet,08:00,50,50,300
 4,Bus,Dhaka,Rajshahi,08:00,50,50,300
